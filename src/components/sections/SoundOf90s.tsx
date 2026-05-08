@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { motion, useTransform, MotionValue } from 'framer-motion'
-import { useSectionHijack } from '../hooks/useSectionHijack'
+import { useSectionHijack } from '../../hooks/useSectionHijack'
 
 const STYLES = [
   {
