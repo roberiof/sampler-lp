@@ -1650,7 +1650,7 @@
     }
     .process-track {
       max-height: none;
-      overflow: visible;
+      overflow: hidden;
       padding-left: 24px;
       align-self: stretch;
     }
