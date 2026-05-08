@@ -1,3 +1,4 @@
+import MobileWarning from './components/MobileWarning'
 import Hero from './components/sections/Hero'
 import WhatIsSampler from './components/sections/WhatIsSampler'
 import SoundOf90s from './components/sections/SoundOf90s'
@@ -11,6 +12,7 @@ import { LenisProvider } from './context/LenisContext'
 export default function App() {
   return (
     <LenisProvider>
+      <MobileWarning />
       <div className="scanlines" aria-hidden="true" />
       <div className="grain" aria-hidden="true" />
       <main>
