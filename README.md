@@ -11,10 +11,10 @@ Practice project. Two goals:
 
 ## Technologies
 
-- **React 18** + **TypeScript** — component model
-- **Vite 5** — dev server / bundler
+- **React 19** + **TypeScript** — component model
+- **Vite 8** — dev server / bundler
 - **Tailwind CSS v4** (`@tailwindcss/vite`) + custom global CSS layer for bespoke editorial styling
-- **Framer Motion 11** — `useTransform` / `MotionValue` for scroll-progress-driven animation
+- **Framer Motion 12** — `useTransform` / `MotionValue` for scroll-progress-driven animation
 - **Lenis** — smooth scroll engine, paired with a custom `useSectionHijack` hook for per-section scroll lock + progress mapping
 
 ## Claude Code Tooling
