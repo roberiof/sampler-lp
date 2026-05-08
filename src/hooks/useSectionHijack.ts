@@ -10,6 +10,8 @@ interface Options {
   onProgress?: (p: number) => void
   /** Disable scroll hijack on viewports ≤900px. Default: false. */
   disableOnMobile?: boolean
+  /** Multiplier applied to touch deltas on mobile. Default: 2.5. */
+  touchMultiplier?: number
 }
 
 /**
@@ -20,7 +22,13 @@ interface Options {
  */
 export function useSectionHijack(
   ref: RefObject<HTMLElement | null>,
-  { scrollDistance = 3500, startLocked = false, onProgress, disableOnMobile = false }: Options = {},
+  {
+    scrollDistance = 3500,
+    startLocked = false,
+    onProgress,
+    disableOnMobile = false,
+    touchMultiplier = 2.5,
+  }: Options = {},
 ): MotionValue<number> {
   const lenis = useLenis()
   const progress = useMotionValue(0)
@@ -132,7 +140,7 @@ export function useSectionHijack(
     }
     const handleTouchMove = (e: TouchEvent) => {
       const cur = e.touches[0].clientY
-      const delta = touchY - cur
+      const delta = (touchY - cur) * touchMultiplier
       touchY = cur
 
       if (lockedRef.current) {
@@ -191,7 +199,7 @@ export function useSectionHijack(
       window.removeEventListener('keydown', handleKey)
       if (lockedRef.current) lenis.start()
     }
-  }, [lenis, ref, scrollDistance, startLocked, hijackEnabled, progress])
+  }, [lenis, ref, scrollDistance, touchMultiplier, startLocked, hijackEnabled, progress])
 
   return progress
 }
