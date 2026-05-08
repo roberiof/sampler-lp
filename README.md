@@ -16,7 +16,15 @@ Practice project. Two goals:
 - **Tailwind CSS v4** (`@tailwindcss/vite`) + custom global CSS layer for bespoke editorial styling
 - **Framer Motion 11** — `useTransform` / `MotionValue` for scroll-progress-driven animation
 - **Lenis** — smooth scroll engine, paired with a custom `useSectionHijack` hook for per-section scroll lock + progress mapping
-- **Canvas 2D** — frame-sequence playback in the hero (`<canvas>` painted from a preloaded image array)
+
+## Claude Code Tooling
+
+**Skills**
+- [`caveman`](https://github.com/juliusbrussee/caveman) — compressed communication mode. Strips filler from Claude's responses while keeping technical accuracy. Cuts token usage ~75% on long sessions.
+- [`frontend-design`](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) — production-grade frontend generation. Steers Claude away from generic AI-flavored layouts toward editorial-quality UI: deliberate typography, spatial rhythm, tactile micro-interactions.
+
+**MCPs**
+- [`cypress-mcp`](https://docs.cypress.io/cloud/integrations/cloud-mcp) — MCP server exposing Cypress to Claude Code. Agent authors, runs, and debugs E2E specs directly from chat: drives the page, reads failures, patches the test or component in-loop.
 
 ## Scripts
 
