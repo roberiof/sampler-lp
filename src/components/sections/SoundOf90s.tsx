@@ -91,7 +91,11 @@ export default function SoundOf90s() {
   const titleScale = useTransform(progress, [0, TITLE_END], [1, 0.92])
 
   const cardsOpacity = useTransform(progress, [TITLE_END * 0.7, TITLE_END], [0, 1])
-  const x = useTransform(progress, [CARDS_START, 1], ['0vw', `-${(STYLES.length - 1) * 100}vw`])
+  const x = useTransform(
+    progress,
+    [CARDS_START, 1],
+    ['0%', `-${((STYLES.length - 1) / STYLES.length) * 100}%`],
+  )
   const indicator = useTransform(progress, [CARDS_START, 1], [0, STYLES.length - 1])
   const hudOpacity = useTransform(progress, [TITLE_END * 0.7, TITLE_END], [0, 1])
 
