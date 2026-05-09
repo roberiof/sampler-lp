@@ -17,6 +17,8 @@ Practice project. Two goals:
 - **Framer Motion 12** — `useTransform` / `MotionValue` for scroll-progress-driven animation
 - **Lenis** — smooth scroll engine, paired with a custom `useSectionHijack` hook for per-section scroll lock + progress mapping
 
+🔗 [VIDEO EXPLAINING ALL THE TECHS](https://www.loom.com/share/b7594e920a77423cb95583e25c961d4a)
+
 ## Claude Code Tooling
 
 **Skills**
